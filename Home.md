@@ -45,7 +45,7 @@ In the pages panel, double click on the parent page to open it.
 
 ## Why a parent page?
 
-The parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
+The parent page is a template that sets the style for all the pages in your document. You will see the document pages below the parent page. 
      
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
