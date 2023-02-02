@@ -7,11 +7,11 @@
 2. [Prerequisites](#prerequisites)
 3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
 4. [Open the pages view](#open-pages-view)
-5. [Insert a text box on the parent page](#insert-a-text-box-on-one-of-the-parent-pages)
-* [Open the parent page]()
-* [Right click to draw a text box]()
-6. [Insert a page number](#insert-the-page-number)
-7. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
+5. [Why a parent page?](#why-a-parent-page)
+* [Open the parent page](#open-the-parent-page)
+* [Draw a text box](#draw-a-text-box)
+6. [Insert current page number](#insert-current-page-number)
+7. [Repeat the steps on the facing page](##repeat-the-steps-on-the-facing-page)
 
 ## What is Indesign?
 
@@ -50,12 +50,12 @@ Select the text tool from the menu bar on the left. Right click where you want t
  
  ![Text box gif](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif)
 
+## Insert current page number
 
-3. From the top menu, select type, insert special character, markers, current pages number. You will see an A on the page as the default symbol where your page number will be.
+From the top menu, select type, insert special character, markers, current page number. You will see an A on the page as the default symbol where your page number will be.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=600>
-
 
 ## Repeat the steps on the facing page
 
