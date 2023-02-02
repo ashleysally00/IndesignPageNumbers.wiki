@@ -33,7 +33,12 @@ At the top of your screen, choose window and pages to go to the pages view. This
 
 ## Insert a text box on one of the parent pages
 
-In the pages panel, double click on a parent page to open it. Parent pages set the style for all the pages in the document. You will see the document pages below the parent pages. 
+In the pages panel, double click on the parent page to open it. 
+
+<a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
+
+Parent pages set the style for all the pages in the document. You will see the document pages below the parent pages. 
 
 Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box.  
 
