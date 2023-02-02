@@ -23,10 +23,10 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Create a document with multiple pages
 
- 1. From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. 
+ 1. From the drop down menu at the top of your screen, choose **file**, **new**, and **document** to open the document panel. 
  2. Choose a premade template from the left or add your own dimensions. 
  * Remember to include the start page and total number of pages.
- 3. Hit create.
+ 3. Hit *create*.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=700>
@@ -34,7 +34,7 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Open pages view
 
-At the top of your screen, choose window and then pages to go to the pages view. This opens up the pages panel. 
+At the top of your screen, choose **window** and then **pages** to go to the pages view. This opens up the pages panel. 
 
 ## Why a parent page?
 
@@ -56,7 +56,7 @@ Select the text tool from the menu bar on the left. Right click where you want t
 
 ## Insert current page number
 
-From the top menu, select type, insert special character, markers, current page number. You will see an A on the page as a placeholder where your page number will be.
+From the top menu, select **type**, **insert special character**, **markers**, **current page number**. You will see an A on the page as a placeholder where your page number will be.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=500>
