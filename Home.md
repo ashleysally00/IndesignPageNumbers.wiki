@@ -38,6 +38,6 @@ From the top menu, select type, insert special characters, marker, pages numbers
 
 ## Repeat the steps on the facing page
 
-Double click on the facing page and repeat the steps to create a text box with a page number there. 
+Double click on the facing page and repeat the steps to create a text box with a page number. 
 
 Indesign automatically will automatically fill in page numbers on the rest of your document. Now you should see a page number on every page. 
