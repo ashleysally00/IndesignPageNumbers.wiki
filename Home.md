@@ -5,7 +5,7 @@
 # Table of Contents
 1. [What is Indesign?](#what-is-indesign)
 2. [Prerequisites](#prerequisites)
-3. [Create a new document](#create-a-new-document)
+3. [Create a document with multiple pages](#create-a-new-document)
 4. [Go to pages view](#pages-view)
 5. [What is a parent page?](#what-is-a-parent-page)
 6. [Steps](#steps)
@@ -18,22 +18,25 @@ InDesign is a desktop publishing software application for page layout and design
 
 Make sure that Indesign is installed and set up on your computer. 
 
-## Create a new document
+## Create a document with multiple pages
 
-At the top of your screen, choose file, new, document. A pop up box will appear. Choose a premade template on the left or fill in the dimensions you want your document to be. Remember to include the total number of pages.
+At the top of your screen, choose file, new, document to go to the document panel. Choose a premade template on the left or add your own dimensions. Set the height, width, gutter, and margins. Include the number of pages you want your document to be.
 
 ![indesign1](https://user-images.githubusercontent.com/74416365/216204275-7877fc1a-506d-4a2d-a9a3-efbc4a2ed7f5.png)
 
 ## Go to Pages View
 
-At the top of your screen, choose window. Choose pages in the dropdown menu to go to pages view. This shows you the pages panel. 
+At the top of your screen, choose window, and then pages to go to the pages view. This opens up the pages panel. 
 
-## What is a parent page?
+## Open the parent pages
 
-In the pages panel, you will see the parent pages in the top right hand corner. Parent pages set the style for all the pages in the document. The document pages are below the parent pages. 
+In the pages panel, double click on a parent page to open it. Parent pages set the style for all the pages in the document. You will see the document pages below the parent pages. 
 
-## Steps
+## Insert a text box 
+Select the text tool from the menu bar on the left. Right click on your page where you want the page number to be. Draw a text box.  
 
-1. Insert a text box on the parent page where you want the page number to be
+From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
 
-2. In the dropdown menu called type, choose insert special characters, marker, pages numbers
+Double click on the facing page and repeat the steps to create a text box with a page number there. 
+
+Indesign automatically will automatically fill in page numbers on the rest of your document. Now you should see a page number on every page. 
