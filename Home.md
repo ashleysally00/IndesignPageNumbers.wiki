@@ -5,12 +5,12 @@
 # Table of Contents
 1. [What is Indesign?](#what-is-indesign)
 2. [Prerequisites](#prerequisites)
-3. [Create a document with multiple pages](#create-a-new-document)
-4. [Open pages view](#pages-view)
-5. [Insert a text box on one of the parent pages]()
-6. [Why a parent page?]()
-7. [Insert the page number]()
-8. [Repeat the steps on the facing page]()
+3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
+4. [Open pages view](#open-pages-view)
+5. [Insert a text box on one of the parent pages](#insert-a-text-box-on-one-of-the-parent-pages)
+6. [Why a parent page?](#why-a-parent-page)
+7. [Insert the page number](#insert-the-page-number)
+8. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
 ## What is Indesign?
 
