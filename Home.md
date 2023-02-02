@@ -7,8 +7,8 @@
 2. [Prerequisites](#prerequisites)
 3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
 4. [Open the pages view](#open-pages-view)
-5. [Why a parent page?](#why-a-parent-page)
-* [Open the parent page](#open-the-parent-page)
+5. [Open the parent page](#open-the-parent-page) 
+* [Why a parent page?](#why-a-parent-page)
 * [Draw a text box](#draw-a-text-box)
 6. [Insert current page number](#insert-current-page-number)
 7. [Repeat the steps on the facing page](##repeat-the-steps-on-the-facing-page)
@@ -36,16 +36,16 @@ Make sure that Indesign is installed and set up on your computer.
 
 At the top of your screen, choose **window** and then **pages** to go to the pages view. This opens up the pages panel. 
 
-## Why a parent page?
-
-The parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
-
 ## Open the parent page
 
 In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
   <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=700 >
+
+## Why a parent page?
+
+The parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
      
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
