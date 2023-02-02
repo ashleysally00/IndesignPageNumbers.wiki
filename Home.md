@@ -6,9 +6,9 @@
 1. [What is Indesign?](#what-is-indesign)
 2. [Prerequisites](#prerequisites)
 3. [Create a document with multiple pages](#create-a-new-document)
-4. [Go to pages view](#pages-view)
-5. [What is a parent page?](#what-is-a-parent-page)
-6. [Steps](#steps)
+4. [Open pages view](#pages-view)
+5. [Insert a text box on one of the parent pages]()
+6. [Repeat the steps on the facing page]()
 
 ## What is Indesign?
 
