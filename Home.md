@@ -23,7 +23,10 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Create a document with multiple pages
 
-From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the left or add your own dimensions. Include the start page and total number of pages. Hit create.
+ 1. From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. 
+ 2. Choose a premade template from the left or add your own dimensions. 
+ * Remember to include the start page and total number of pages.
+ 3. Hit create.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=700>
