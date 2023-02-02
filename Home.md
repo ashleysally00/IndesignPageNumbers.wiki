@@ -20,7 +20,7 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Create a document with multiple pages
 
-From the drop down menu at the top of your screen, choose file, new, and then document to open the document panel. Choose a premade template on the left or add your own dimensions. Set the height, width, gutter, and margins and start page. Include the number of pages you want your document to be.
+From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the lefthand side or add your own dimensions on the right. Remember to set the height, width, gutter, margins and start page. Include the total number of pages. Then hit the create button to create your document. 
 
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
@@ -29,13 +29,13 @@ From the drop down menu at the top of your screen, choose file, new, and then do
 
 ## Open pages view
 
-At the top of your screen, choose window, and then pages to go to the pages view. This opens up the pages panel. 
+At the top of your screen, choose window and pages to go to the pages view. This opens up the pages panel. 
 
 ## Insert a text box on one of the parent pages
 
 In the pages panel, double click on a parent page to open it. Parent pages set the style for all the pages in the document. You will see the document pages below the parent pages. 
 
-Select the text tool from the menu bar on the left. Right click on your page where you want the page number to be. Draw a text box.  
+Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box.  
 
 From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
 
