@@ -23,7 +23,7 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Create a document with multiple pages
 
-From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the lefthand side or add your own dimensions on the right. Remember to set the height, width, gutter, margins and start page. Include the total number of pages. Then hit the create button to create your document. 
+From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the left or add your own dimensions on the right. Remember to set height, width, gutter, margins and start page. Include the total number of pages. Then hit the create button to create your document. 
 
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
@@ -55,6 +55,7 @@ Select the text tool from the menu bar on the left. Right click where you want t
 
 ## Repeat the steps on the facing page
 
-Double click on the facing page and repeat the steps to create a text box with a page number. 
+Double click on the facing page and repeat the steps to inert a page number. 
 
 Indesign will automatically add page numbers to the rest of your document. Now you should see a page number on every page. 
+
