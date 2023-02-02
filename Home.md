@@ -52,7 +52,7 @@ Select the text tool from the menu bar on the left. Right click where you want t
 
 ## Insert current page number
 
-From the top menu, select type, insert special character, markers, current page number. You will see an A on the page as the default symbol where your page number will be.
+From the top menu, select type, insert special character, markers, current page number. You will see an A on the page as a placeholder where your page number will be.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=600>
