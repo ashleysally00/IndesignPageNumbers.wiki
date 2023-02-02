@@ -43,12 +43,13 @@ The parent page is a template that sets the style for the pages in your document
 In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
-<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
+  <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
      
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
  
- ![ Alt text](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif) / ! [](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif)
+ ![Text box gif](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif)
+
 
 3. From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
 
