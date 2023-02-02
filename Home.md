@@ -8,8 +8,8 @@
 3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
 4. [Open pages view](#open-pages-view)
 5. [Inserting a text box on the parent page](#insert-a-text-box-on-one-of-the-parent-pages)
-* [open the parent page]()
-* [right click and draw a text box]()
+* [Open the parent page]()
+* [Right click and draw a text box]()
 6. [Inserting the page number](#insert-the-page-number)
 7. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
@@ -38,15 +38,18 @@ At the top of your screen, choose window, then pages to go to the pages view. Th
 
 The parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
 
-## Inserting a text box on the parent page
+## Open the parent page
 
-1. In the pages panel, double click on the parent page to open it. 
+In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
      
-2. Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box. 
+## Draw a text box
+Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
  
+ ![ Alt text](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif) / ! [](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif |width=900)
+
 3. From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
 
 ## Repeat the steps on the facing page
