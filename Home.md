@@ -47,7 +47,9 @@ In the pages panel, double click on the parent page to open it.
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
  
- ![Text box gif](https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif)
+
+<a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif">
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif" width=700>
 
 ## Insert current page number
 
