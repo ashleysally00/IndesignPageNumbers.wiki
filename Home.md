@@ -43,6 +43,7 @@ The parent page is a template that sets the style for the pages in your document
 1. In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
      
 2. Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box. 
  
