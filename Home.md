@@ -53,6 +53,10 @@ Select the text tool from the menu bar on the left. Right click where you want t
 
 3. From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
 
+<a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=600>
+
+
 ## Repeat the steps on the facing page
 
 Double click on the facing page and repeat the steps to inert a page number. 
