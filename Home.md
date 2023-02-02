@@ -6,11 +6,11 @@
 1. [What is Indesign?](#what-is-indesign)
 2. [Prerequisites](#prerequisites)
 3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
-4. [Open pages view](#open-pages-view)
-5. [Inserting a text box on the parent page](#insert-a-text-box-on-one-of-the-parent-pages)
+4. [Open the pages view](#open-pages-view)
+5. [Insert a text box on the parent page](#insert-a-text-box-on-one-of-the-parent-pages)
 * [Open the parent page]()
-* [Right click and draw a text box]()
-6. [Inserting the page number](#insert-the-page-number)
+* [Right click to draw a text box]()
+6. [Insert a page number](#insert-the-page-number)
 7. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
 ## What is Indesign?
