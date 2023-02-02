@@ -11,7 +11,7 @@
  * [Why a parent page?](#why-a-parent-page)
 6. [Draw a text box](#draw-a-text-box)
 7. [Insert current page number](#insert-current-page-number)
-8. [Repeat the steps on the facing page](##repeat-the-steps-on-the-facing-page)
+8. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
 ## What is Indesign?
 
