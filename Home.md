@@ -32,7 +32,7 @@ From the drop down menu at the top of your screen, choose file, new, and documen
 
 ## Open pages view
 
-At the top of your screen, choose window, then pages to go to the pages view. This opens up the pages panel. 
+At the top of your screen, choose window and then pages to go to the pages view. This opens up the pages panel. 
 
 ## Why a parent page?
 
