@@ -9,7 +9,8 @@
 4. [Open pages view](#pages-view)
 5. [Insert a text box on one of the parent pages]()
 6. [Why a parent page?]()
-7. [Repeat the steps on the facing page]()
+7. [Insert the page number]()
+8. [Repeat the steps on the facing page]()
 
 ## What is Indesign?
 
@@ -42,6 +43,7 @@ In the pages panel, double click on the parent page to open it.
 ## Why a parent page?
 A parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
 
+## Insert the page number
 Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box.  
 
 From the top menu, select type, insert special characters, marker, pages numbers. You will see an A on the page as the default symbol where your page number will be.
