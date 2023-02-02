@@ -35,4 +35,5 @@ In the pages panel, you will see the parent pages in the top right hand corner. 
 ## Steps
 
 1. Insert a text box on the parent page where you want the page number to be
-2.In the dropdown menu for type, choose insert special characters, marker, pages numbers
+
+2. In the dropdown menu called type, choose insert special characters, marker, pages numbers
