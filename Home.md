@@ -8,7 +8,8 @@
 3. [Create a document with multiple pages](#create-a-new-document)
 4. [Open pages view](#pages-view)
 5. [Insert a text box on one of the parent pages]()
-6. [Repeat the steps on the facing page]()
+6. [Why a parent page?]()
+7. [Repeat the steps on the facing page]()
 
 ## What is Indesign?
 
@@ -38,7 +39,8 @@ In the pages panel, double click on the parent page to open it.
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
 
-Parent pages set the style for all the pages in the document. You will see the document pages below the parent pages. 
+## Why a parent page?
+A parent page is a template that sets the style for the pages in your document. You will see the document pages below the parent page. 
 
 Select the text tool from the menu bar on the left. Right click on your page where you want the page number. Draw a text box.  
 
