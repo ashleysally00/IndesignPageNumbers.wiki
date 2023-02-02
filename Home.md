@@ -23,11 +23,10 @@ Make sure that Indesign is installed and set up on your computer.
 
 ## Create a document with multiple pages
 
-From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the left or add your own dimensions on the right. Remember to set height, width, gutter, margins and start page. Include the total number of pages. Then hit the create button to create your document. 
-
+From the drop down menu at the top of your screen, choose file, new, and document to open the document panel. Choose a premade template from the left or add your own dimensions. Include the start page and total number of pages. Hit create.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
-<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=900>
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=700>
 
 
 ## Open pages view
@@ -43,7 +42,7 @@ The parent page is a template that sets the style for the pages in your document
 In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
-  <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=900 >
+  <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=700 >
      
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
@@ -55,7 +54,7 @@ Select the text tool from the menu bar on the left. Right click where you want t
 From the top menu, select type, insert special character, markers, current page number. You will see an A on the page as a placeholder where your page number will be.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
-<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=600>
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=500>
 
 ## Repeat the steps on the facing page
 
