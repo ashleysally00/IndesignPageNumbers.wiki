@@ -23,7 +23,8 @@ Make sure that Indesign is installed and set up on your computer.
 From the drop down menu at the top of your screen, choose file, new, and then document to open the document panel. Choose a premade template on the left or add your own dimensions. Set the height, width, gutter, and margins and start page. Include the number of pages you want your document to be.
 
 
-![indesign2](https://user-images.githubusercontent.com/74416365/216271690-19db061d-1bb8-429e-a3a9-e609be0e7b3e.png)
+<a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
+<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=900 >
 
 
 ## Open pages view
