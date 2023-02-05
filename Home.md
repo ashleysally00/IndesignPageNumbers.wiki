@@ -73,7 +73,7 @@ You will see an A on the page as a placeholder where your page number will be.
 
 ## Repeat the steps on the facing page
 
-Double click on the facing page and repeat the steps to insert a page number. 
-
-Indesign will automatically add page numbers to the rest of your document. Now you should see a page number on every page. 
+Double click on the facing page and repeat the steps to insert a page number. Indesign will automatically add page numbers to the rest of your document.
+# Result 
+Now you should see a page number on every page. 
 
