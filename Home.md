@@ -13,6 +13,7 @@
 7. [Insert current page number](#insert-current-page-number)
 8. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
+# Concepts
 ## What is Indesign?
 
 InDesign is a desktop publishing software application used for page layout and design. It was developed by Adobe. 
