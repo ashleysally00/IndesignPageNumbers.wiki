@@ -22,6 +22,7 @@ InDesign is a desktop publishing software application used for page layout and d
 
 Make sure that Indesign is installed and set up on your computer. 
 
+# Tasks
 ## Create a document with multiple pages
 
  1. Open the document panel. From the drop-down menu at the top of the screen, choose **File** > **New**.
