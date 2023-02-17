@@ -1,4 +1,4 @@
-# Adding Page Numbers in Indesign
+# Quick Start Guide to Page Numbers in Indesign
 
 *Disclaimer: This is example software documentation Ashley wrote for her online technical writing portfolio. Ashley is not affiliated with Adobe Indesign. This content may be outdated as of February 1, 2023.*
 
