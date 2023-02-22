@@ -41,15 +41,16 @@ At the top of your screen, choose **Window** > **Pages** to go to the pages view
 
 ## Open the parent page
 
+
+> **_NOTE:_**  The parent page is a template that sets the style for all the pages in your document. You will see the document pages below the parent page.
+
+
+
 In the pages panel, double click on the parent page to open it. 
      
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
   <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=700 >
 
-## Why a parent page?
-
-The parent page is a template that sets the style for all the pages in your document. You will see the document pages below the parent page. 
-     
 ## Draw a text box
 Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
  
