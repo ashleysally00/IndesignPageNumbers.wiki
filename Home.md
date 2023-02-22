@@ -61,10 +61,7 @@ Select the text tool from the menu bar on the left. Right click where you want t
 
 From the top menu, select **Type** > **Insert Special Character** > **Markers** > **Current Page Number**. 
 
-<a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png">
-<img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/CurrentPageNumber.png" width=500>
-
-## Placeholder text
+## Note the placeholder text
 You will see an A on the page as a placeholder where your page number will be.
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/A.png">
