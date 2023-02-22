@@ -15,7 +15,7 @@
 # Concepts
 ## What is Indesign?
 
-Adobe InDesign is a desktop publishing software application used for page layout and design.  
+Adobe InDesign is a desktop publishing software application for page layout and design.  
 
 ## Prerequisites
 
