@@ -51,7 +51,10 @@ In the pages panel, double click on the parent page to open it.
   <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=700 >
 
 ## Draw a text box
-Select the text tool from the menu bar on the left. Right click where you want to place the page number. Draw a text box. 
+
+   1. Select the text tool from the menu bar on the left. 
+   2. Right click where you want to place the page number. 
+   3. Draw a text box. 
  
 
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif">
