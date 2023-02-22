@@ -47,7 +47,8 @@ At the top of your screen, choose **Window** > **Pages** to go to the pages view
 
 
 In the pages panel, double click on the parent page to open it. 
-     
+
+##### Figure 2. The pages panel.
   <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png">
   <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign4.png" width=700 >
 
@@ -57,7 +58,7 @@ In the pages panel, double click on the parent page to open it.
    2. Right click where you want to place the page number. 
    3. Draw a text box. 
  
-
+##### Figure 3. Drawing a text box.
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/TextBox.gif" width=700>
 
@@ -68,6 +69,7 @@ From the top menu, select **Type** > **Insert Special Character** > **Markers** 
 ## Note the placeholder text
 You will see an A on the page as a placeholder where your page number will be.
 
+##### Figure 4. Placeholder text.
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/A.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/A.png" width=500>
 
