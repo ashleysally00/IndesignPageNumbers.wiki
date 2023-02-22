@@ -30,6 +30,7 @@ Make sure that Indesign is installed and set up on your computer.
   > **_NOTE:_**  Remember to include the start page and total number of pages.
  4. Choose **Create**.
 
+##### Figure 1. Create a template.
 <a href="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png">
 <img src="https://github.com/ashleysally00/IndesignPageNumbers/blob/main/indesign2.png" width=700>
 
