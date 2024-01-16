@@ -1,9 +1,9 @@
-# Quick Start Guide to Page Numbers in Indesign
+# Quick Start Guide to Page Numbers in InDesign
 
-*Disclaimer: This is example software documentation. Ashley is not affiliated with Adobe Indesign.*
+*Disclaimer: This is example software documentation. Ashley is not affiliated with Adobe InDesign.*
 
 # Table of Contents
-1. [What is Indesign?](#what-is-indesign)
+1. [What is InDesign?](#what-is-inDesign)
 2. [Prerequisites](#prerequisites)
 3. [Create a document with multiple pages](#create-a-document-with-multiple-pages)
 4. [Open the pages view](#open-pages-view)
@@ -13,7 +13,7 @@
 8. [Repeat the steps on the facing page](#repeat-the-steps-on-the-facing-page)
 
 # Concepts
-## What is Indesign?
+## What is InDesign?
 
 Adobe InDesign is a desktop publishing software application for page layout and design.  
 
