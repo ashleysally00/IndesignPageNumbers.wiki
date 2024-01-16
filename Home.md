@@ -1,6 +1,6 @@
 # Quick Start Guide to Page Numbers in Indesign
 
-*Disclaimer: This is example software documentation Ashley wrote for her online technical writing portfolio. Ashley is not affiliated with Adobe Indesign. This content may be outdated as of February 1, 2023.*
+*Disclaimer: This is example software documentation. Ashley is not affiliated with Adobe Indesign.*
 
 # Table of Contents
 1. [What is Indesign?](#what-is-indesign)
