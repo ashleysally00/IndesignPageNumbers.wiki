@@ -1,4 +1,4 @@
-# How to Add Page Numbers to Your InDesign Document
+# Add Page Numbers to Your InDesign Document
 
  <span style= color: gray > This tutorial is recommended for anyone who wants to add page numbers to an Adobe InDesign document.</span>
 
